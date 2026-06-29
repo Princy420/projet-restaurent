@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Histoire | L'Étoile Dorée</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header scrolled"> <nav class="navbar container">
+            <a href="index.html" class="logo">L'Étoile<span>Dorée</span></a>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="A-propos.html" class="nav-link active">À Propos</a></li>
+                    <li><a href="Menu.html" class="nav-link">Le Menu</a></li>
+                    <li><a href="Reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="Contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <a href="Reservation.html" class="btn btn-primary btn-nav">Réserver une table</a>
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 100px;">
+        <section class="about-section container section-padding">
+            <div class="about-grid">
+                <div class="about-text-box fade-in appear">
+                    <span class="section-tag">Notre Histoire</span>
+                    <h2 class="section-title">L'alliance de la tradition et de l'audace</h2>
+                    <p>Fondé sur la passion des produits d'exception, notre établissement réinvente les codes de la gastronomie. Chaque assiette est pensée comme une œuvre d'art, associant textures audacieuses et goûts authentiques.</p>
+                    <p>Le Chef insuffle sa vision moderne en travaillant exclusivement avec des producteurs locaux et éco-responsables, garantissant une fraîcheur absolue au fil des saisons.</p>
+                </div>
+                <div class="about-gallery fade-in appear">
+                    <div class="img-wrapper main-img">
+                        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Chef dressant un plat">
+                    </div>
+                    <div class="img-wrapper secondary-img">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Salle moderne">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-top container">
+            <div class="footer-info">
+                <a href="index.html" class="logo footer-logo">L'Étoile<span>Dorée</span></a>
+                <p class="footer-desc">Une expérience sensorielle inoubliable où l'élégance s'invite à votre table.</p>
+                <ul class="social-links">
+                    <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a></li>
+                </ul>
+            </div>
+            <div class="footer-hours">
+                <h3>Horaires d'Ouverture</h3>
+                <ul>
+                    <li><span>Mardi - Vendredi</span> <span>12:00 - 14:30 / 19:30 - 22:30</span></li>
+                    <li><span>Samedi</span> <span>19:00 - 23:00</span></li>
+                    <li><span>Dimanche & Lundi</span> <span class="closed">Fermé</span></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 42 Rue de la Haute Gastronomie, 75001 Paris</p>
+                <p><i class="fa-solid fa-phone"></i> +33 1 23 45 67 89</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="container">© 2026 L'Étoile Dorée. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

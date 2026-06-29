@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Étoile Dorée | Restaurant Gastronomique & Moderne</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar container">
+            <a href="#" class="logo">L'Étoile<span>Dorée</span></a>
+            
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="A-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="Menu.html" class="nav-link">Le Menu</a></li>
+                    <li><a href="Reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="Contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#reservation" class="btn btn-primary btn-nav">Réserver une table</a>
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-subtitle">Une Expérience Culinaire Unique</span>
+                <h1 class="hero-title">L'art de la haute cuisine moderne</h1>
+                <p class="hero-text">Découvrez des saveurs raffinées et des techniques d'avant-garde au cœur d'une atmosphère élégante et intimiste.</p>
+                <div class="hero-cta">
+                    <a href="Menu.html" class="btn btn-primary">Découvrir le Menu</a>
+                    <a href="Reservation.html" class="btn btn-secondary">Réserver une table</a>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="A-propos.html"><i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </section>
+
+        <section id="apropos" class="about-section container section-padding">
+            <div class="about-grid">
+                <div class="about-text-box fade-in">
+                    <span class="section-tag">Notre Histoire</span>
+                    <h2 class="section-title">L'alliance de la tradition et de l'audace</h2>
+                    <p>Fondé sur la passion des produits d'exception, notre établissement réinvente les codes de la gastronomie. Chaque assiette est pensée comme une œuvre d'art, associant textures audacieuses et goûts authentiques.</p>
+                    <p>Le Chef insuffle sa vision moderne en travaillant exclusivement avec des producteurs locaux et éco-responsables, garantissant une fraîcheur absolue au fil des saisons.</p>
+                </div>
+                <div class="about-gallery fade-in">
+                    <div class="img-wrapper main-img">
+                        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80" alt="Chef dressant un plat élégant">
+                    </div>
+                    <div class="img-wrapper secondary-img">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Salle moderne du restaurant">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-tag">Créations</span>
+                    <h2 class="section-title">La Carte du Moment</h2>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="entrees">Entrées</button>
+                    <button class="tab-btn" data-target="plats">Plats</button>
+                    <button class="tab-btn" data-target="desserts">Desserts</button>
+                    <button class="tab-btn" data-target="boissons">Boissons</button>
+                </div>
+
+                <div class="menu-grid" id="menuGrid">
+                    </div>
+            </div>
+        </section>
+
+        <section class="reservation-section section-padding">
+            <div class="container reservation-container">
+                <div class="reservation-card">
+                    <div class="text-center">
+                        <span class="section-tag">Table</span>
+                        <h2 class="section-title">Réserver une Table</h2>
+                        <p class="reservation-subtitle">Pour les réservations de plus de 8 personnes, veuillez nous contacter directement par téléphone.</p>
+                    </div>
+
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="guestName">Nom complet</label> -->
+                                <input type="text" id="guestName" required placeholder="Votre nom complet ici">
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="guestEmail">Adresse Email</label> -->
+                                <input type="email" id="guestEmail" required placeholder="Votre adresse Email">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="guestPhone">Téléphone</label> -->
+                                <input type="tel" id="guestPhone" required placeholder="Votre numéro téléphone mobile">
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="guestCount">Nombre de convives</label> -->
+                                <select id="guestCount" required>
+                                    <option value="" disabled selected>Choisir...</option>
+                                    <option value="2">2 Personnes</option>
+                                    <option value="4">4 Personnes</option>
+                                    <option value="6">6 Personnes</option>
+                                    <!-- <option value="8">8 Personnes</option>
+                                    <option value="10">10 Personnes</option> -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="resDate">Date</label> -->
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="resTime">Heure</label> -->
+                                <input type="time" id="resTime" required>
+                            </div>
+                        </div>
+                        <div class="text-center btn-submit-wrapper">
+                            <button type="submit" class="btn btn-primary btn-block">Confirmer la demande</button>
+                        </div>
+                    </form>
+                    <div id="formFeedback" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="main-footer">
+        <div class="footer-top container">
+            <div class="footer-info">
+                <a href="#" class="logo footer-logo">L'Étoile<span>Dorée</span></a>
+                <p class="footer-desc">Une expérience sensorielle inoubliable où l'élégance s'invite à votre table.</p>
+                <ul class="social-links">
+                    <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                    <li><a href="#" aria-label="TripAdvisor"><i class="fa-brands fa-tripadvisor"></i></a></li>
+                </ul>
+            </div>
+
+            <div class="footer-hours">
+                <h3>Horaires d'Ouverture</h3>
+                <ul>
+                    <li><span>Mardi - Vendredi</span> <span>12:00 - 14:30 / 19:30 - 22:30</span></li>
+                    <li><span>Samedi</span> <span>19:00 - 23:00</span></li>
+                    <li><span>Dimanche & Lundi</span> <span class="closed">Fermé</span></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 42 Rue de la Haute Gastronomie, 75001 Paris</p>
+                <p><i class="fa-solid fa-phone"></i> +33 1 23 45 67 89</p>
+                <p><i class="fa-solid fa-envelope"></i> contact@letoiledoree.com</p>
+            </div>
+        </div>
+
+        <div class="footer-map container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.991440608124!2d2.329433476839366!3d48.85837360070842!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sfr!2sfr!4v1700000000000!5m2!1sfr!2sfr" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <div class="footer-bottom">
+            <p class="container">&copy; 2026 L'Étoile Dorée. Tous droits réservés. By Princy RAJAONARISON.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

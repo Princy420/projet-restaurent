@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réserver une Table | L'Étoile Dorée</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header scrolled">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">L'Étoile<span>Dorée</span></a>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="A-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="Menu.html" class="nav-link">Le Menu</a></li>
+                    <li><a href="Reservation.html" class="nav-link active">Réservation</a></li>
+                    <li><a href="Contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <a href="Reservation.html" class="btn btn-primary btn-nav">Réserver une table</a>
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 100px;">
+        <section class="reservation-section section-padding">
+            <div class="container reservation-container">
+                <div class="reservation-card">
+                    <div class="text-center">
+                        <span class="section-tag">Table</span>
+                        <h2 class="section-title">Réserver une Table</h2>
+                        <p class="reservation-subtitle">Pour les réservations de plus de 8 personnes, veuillez nous contacter directement par téléphone.</p>
+                    </div>
+
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="guestName">Nom complet</label> -->
+                                <input type="text" id="guestName" required placeholder="Votre nom complet ici">
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="guestEmail">Adresse Email</label> -->
+                                <input type="email" id="guestEmail" required placeholder="Votre adresse Email">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="guestPhone">Téléphone</label> -->
+                                <input type="tel" id="guestPhone" required placeholder="Votre numéro téléphone mobile">
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="guestCount">Nombre de convives</label> -->
+                                <select id="guestCount" required>
+                                    <option value="" disabled selected>Choisir...</option>
+                                    <option value="2">2 Personnes</option>
+                                    <option value="4">4 Personnes</option>
+                                    <option value="6">6 Personnes</option>
+                                    <!-- <option value="8">8 Personnes</option>
+                                    <option value="10">10 Personnes</option> -->
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <!-- <label for="resDate">Date</label> -->
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="form-group">
+                                <!-- <label for="resTime">Heure</label> -->
+                                <input type="time" id="resTime" required>
+                            </div>
+                        </div>
+                        <div class="text-center btn-submit-wrapper">
+                            <button type="submit" class="btn btn-primary btn-block">Confirmer la demande</button>
+                        </div>
+                    </form>
+                    <div id="formFeedback" class="form-feedback hidden"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p class="container">© 2026 L'Étoile Dorée. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

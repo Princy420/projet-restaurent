@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Carte & Commande | L'Étoile Dorée</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2 family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header scrolled">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">L'Étoile<span>Dorée</span></a>
+            <div class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Accueil</a></li>
+                    <li><a href="A-propos.html" class="nav-link">À Propos</a></li>
+                    <li><a href="Menu.html" class="nav-link active">Le Menu</a></li>
+                    <li><a href="Reservation.html" class="nav-link">Réservation</a></li>
+                    <li><a href="Contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <button class="cart-toggle-btn" id="cartToggleBtn">
+                    <i class="fa-solid fa-basket-shopping"></i>
+                    <span id="cartCount">0</span>
+                </button>
+                <button class="burger-menu" id="burgerBtn" aria-label="Ouvrir le menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 120px;">
+        <section class="menu-section section-padding">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-tag">Commande en ligne</span>
+                    <h2 class="section-title">Notre Carte Gastronomique</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 30px;">Cliquez sur un plat pour voir ses ingrédients secrets et l'ajouter à votre panier.</p>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="entrees">Entrées</button>
+                    <button class="tab-btn" data-target="plats">Plats Principiaux</button>
+                    <button class="tab-btn" data-target="desserts">Desserts</button>
+                    <button class="tab-btn" data-target="boissons">Boissons & Caves</button>
+                </div>
+
+                <div class="menu-commerce-grid" id="menuGrid"></div>
+
+                <div class="menu-commerce-grid" id="menuGrid">
+                </div>
+            
+                <div class="text-center" style="margin-top: 40px;">
+                    <button id="loadMoreBtn" class="btn btn-secondary" style="padding: 12px 30px; min-width: 200px;">
+                        Voir plus de créations
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Votre Commande</h3>
+            <button class="close-cart" id="closeCartBtn">&times;</button>
+        </div>
+        <div class="cart-items-container" id="cartItemsContainer">
+            <p class="empty-cart-msg">Votre panier est vide.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total :</span>
+                <span id="cartTotalAmount">0.00 €</span>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkoutBtn" disabled>Passer la commande</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <div class="product-modal" id="productModal">
+        <button class="close-modal" id="closeModalBtn">&times;</button>
+        <div class="modal-content" id="modalProductContent">
+            </div>
+    </div>
+    <div class="modal-overlay" id="modalOverlay"></div>
+
+    <footer class="main-footer">
+        <div class="footer-bottom">
+            <p class="container">© 2026 L'Étoile Dorée. Commandes sécurisées.</p>
+        </div>
+    </footer>
+
+    <div id="receiptModal" class="modal-overlay hidden">
+        <div class="receipt-card">
+            <div class="receipt-header">
+                <div class="receipt-icon">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h2>Commande Confirmée</h2>
+                <p class="subtitle">Merci pour votre confiance !</p>
+            </div>
+            
+            <div class="receipt-body">
+                <div class="restaurant-info">
+                    <h3>L'Étoile<span>Dorée</span></h3>
+                    <p>Gastronomie & Modernité</p>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div id="receiptItems" class="receipt-items">
+                    </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="receipt-total">
+                    <span>Total Payé</span>
+                    <span id="receiptTotalValue" class="total-price">0.00 €</span>
+                </div>
+                
+                <div class="delivery-notice">
+                    <i class="fa-solid fa-truck-ramp-box"></i>
+                    <p>Votre commande est déjà prise en charge par notre chef et sera livrée chez vous d'ici <strong>1 à 2 heures</strong>.</p>
+                </div>
+            </div>
+            
+            <div class="receipt-footer">
+                <button id="closeReceiptBtn" class="btn btn-primary">Fermer et retourner à l'accueil</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
